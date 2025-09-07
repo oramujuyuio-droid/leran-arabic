@@ -1,0 +1,333 @@
+/* ------------------ إعدادات عامة ------------------ */
+body {
+    font-family: "Tahoma", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+    color: #333;
+    direction: rtl;
+    text-align: center;
+}
+
+/* ------------------ الهيدر ------------------ */
+header {
+    background: #007bff;
+    color: white;
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+    color: yellow;
+}
+
+/* ------------------ تباعد الهيدر ------------------ */
+.hero,
+.contact-page,
+.about-page,
+.grammar-page {
+    padding-top: 220px;
+    /* زيادة المسافة عن الهيدر */
+    padding-bottom: 50px;
+}
+
+/* ------------------ قسم الترحيب ------------------ */
+.hero {
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+.hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* ------------------ صورة المعلم + النص الترحيبي ------------------ */
+.teacher-welcome {
+    position: relative;
+    display: inline-block;
+    margin: 20px auto;
+}
+
+.teacher-welcome img {
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.teacher-welcome .welcome-text {
+    position: relative;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 123, 255, 0.9);
+    color: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ------------------ أزرار الصفحة الرئيسية ------------------ */
+.hero .links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    /* بعيد عن الصورة والهيدر */
+}
+
+.hero .btn {
+    background: white;
+    color: #007bff;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.hero .btn:hover {
+    background: yellow;
+    color: black;
+    transform: scale(1.1);
+}
+
+/* ألوان مميزة لكل زر في الرئيسية */
+.about {
+    border: 2px solid #28a745;
+}
+
+.grammar {
+    border: 2px solid #ff5722;
+}
+
+.contact {
+    border: 2px solid #6f42c1;
+}
+
+/* ------------------ صفحات النبذة والنحو ------------------ */
+.about-page h2,
+.contact-page h2,
+.grammar-page h2 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.contact-page p,
+.about-page p,
+.grammar-page p {
+    font-size: 16px;
+}
+
+/* ------------------ نموذج الاتصال ------------------ */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    background: #6f42c1;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #5a35a0;
+    transform: scale(1.05);
+}
+
+/* ------------------ قسم الفيديو ------------------ */
+.video-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.video-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 320px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card iframe {
+    border-radius: 8px;
+    width: 100%;
+    height: 180px;
+}
+
+.video-card p {
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: center;
+    color: #007bff;
+}
+
+/* تأثير الهوفر */
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 600px) {
+    .video-card {
+        max-width: 100%;
+    }
+    .video-card iframe {
+        height: 200px;
+    }
+}
+
+/* ------------------ أزرار السوشيال ميديا ------------------ */
+.social-links {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    z-index: 10;
+    position: relative;
+}
+
+.social-links .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.social-links .btn:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    opacity: 0.95;
+}
+
+.tiktok {
+    background: #000;
+}
+
+.youtube {
+    background: #ff0000;
+}
+
+.facebook {
+    background: #1877f2;
+}
+
+.phone {
+    background: #28a745;
+}
+
+/* ------------------ الفوتر ------------------ */
+footer {
+    background: #343a40;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* ------------------ تحسين الموبايل ------------------ */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero .links,
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .teacher-welcome img {
+        max-width: 90%;
+    }
+}
